@@ -1,0 +1,15 @@
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\bin\Debug\net10.0\Ex1.exe
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\bin\Debug\net10.0\Ex1.deps.json
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\bin\Debug\net10.0\Ex1.runtimeconfig.json
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\bin\Debug\net10.0\Ex1.dll
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\bin\Debug\net10.0\Ex1.pdb
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.AssemblyInfoInputs.cache
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.AssemblyInfo.cs
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.csproj.CoreCompileInputs.cache
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.sourcelink.json
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.dll
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\refint\Ex1.dll
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.pdb
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\Ex1.genruntimeconfig.cache
+C:\Users\FISEI-LB6\Videos\Nueva carpeta\Ex1\obj\Debug\net10.0\ref\Ex1.dll
